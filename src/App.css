@@ -1,0 +1,37 @@
+body {
+  background-color: yellow;
+}
+.na{
+  color: rgb(223, 17, 120);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.productsContainer{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+   gap:10px;
+}
+.productItem{
+
+  border: 5px solid rgb(91, 19, 185);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.productTitle{
+  font-size: large;
+ color: rgb(212, 18, 18);
+ font-weight: 100px;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+ font-size: 25px;
+
+}
+.productPrice{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
+
+}
+.productImage{
+  width: 100%;
+
+}
+
+
